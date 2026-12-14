@@ -1,0 +1,32 @@
+# Conceptos Informáticos con Ejemplos de Finca
+
+Proyecto editorial y técnico de **Lucas Mateo Tabares Franco**: explicar informática, programación, redes, bases de datos, sistemas, arquitectura y automatización con ejemplos concretos de finca — lotes, café y plátano, viveros, distancias de siembra, cosecha, beneficiadero, insumos, clima, inventario, rutas y veredas.
+
+La analogía de finca ayuda a entender el mecanismo real, sin sacrificar la precisión informática. Cero datos privados, cero credenciales, cero rutas sensibles.
+
+## Cómo funciona
+
+Cada episodio vive en `episodios/NNN-tema/` con:
+
+1. `guion.md` — explicación base: concepto informático y su analogía de finca.
+2. `guion-audio.txt` — versión limpia para narración y ElevenReader, sin símbolos difíciles de leer en voz alta.
+3. `audio.mp3` — audio narrado, cuando exista.
+4. `metadatos.md` — título, concepto, analogía, estado y textos listos para YouTube y Spotify.
+
+Estados: `borrador` → `listo para audio` → `publicado`.
+
+## Canales
+
+- **YouTube:** video/audio con título, descripción, etiquetas y resumen del concepto.
+- **Spotify:** episodio de podcast o cápsula de audio.
+- **ElevenReader:** lectura con voz natural del guion limpio.
+
+## Regla PUBLICABLE
+
+Cuando Lucas dice «PUBLICABLE», «esto es un publicable» o «marca esto como publicable», la explicación se convierte en pieza formal del proyecto: guion pulido con ejemplo de finca, texto limpio para audio/ElevenReader, textos y metadatos para YouTube y Spotify, guardado en este repositorio con el índice actualizado y sin datos sensibles.
+
+## Índice de episodios
+
+| N.º | Título | Concepto | Estado |
+|---|---|---|---|
+| 001 | xarray: datos con etiquetas, como costales rotulados | Arreglos multidimensionales etiquetados, alineación, zonas horarias | listo para audio |
