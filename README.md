@@ -40,3 +40,7 @@ enlazar otros con `[[id]]`. Herramienta propia en `herramientas/notas.py`
 <etiqueta>` filtra por etiqueta y `nueva episodio "<titulo>"` crea desde
 plantilla (`plantillas/episodio.md`). Pruebas: `python3 -m unittest
 discover herramientas`.
+
+## Crédito de origen
+
+Gracias a **zk-org** y a los contribuidores de [zk](https://github.com/zk-org/zk), proyecto bajo licencia GPL-3.0, del que se cosecharon solo ideas de notas enlazadas. No se copió código GPL; la implementación aquí es propia bajo MIT.
