@@ -1,3 +1,11 @@
+---
+id: 001-xarray
+titulo: xarray: datos con etiquetas, como costales rotulados
+tipo: episodio
+etiquetas: xarray, datos, clima, finca
+alias: xarray
+---
+
 # 001 — xarray: datos con etiquetas, como costales rotulados
 
 **Concepto informático:** arreglos y datasets multidimensionales con etiquetas, alineación por coordenadas y zonas horarias en series temporales.
