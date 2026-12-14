@@ -41,6 +41,48 @@ enlazar otros con `[[id]]`. Herramienta propia en `herramientas/notas.py`
 plantilla (`plantillas/episodio.md`). Pruebas: `python3 -m unittest
 discover herramientas`.
 
+## Qué incluye
+
+- Episodios numerados con guion, narración limpia para audio y textos de
+  publicación para YouTube, Spotify y ElevenReader.
+- Herramienta propia de notas enlazadas (`herramientas/notas.py`) con
+  índice generado, auditoría de enlaces rotos y búsqueda por etiqueta.
+- Plantilla de episodio para que cada pieza nueva nazca con la misma
+  estructura y el mismo control de calidad.
+
+## Uso
+
+Para escuchar o leer un episodio, entra a su carpeta en `episodios/` y
+abre el guion o el audio. Para trabajar el índice de notas:
+
+```bash
+python3 herramientas/notas.py indice
+python3 herramientas/notas.py revisar
+python3 -m unittest discover herramientas
+```
+
+## Estructura
+
+```text
+episodios/NNN-tema/   guion, narración, publicación y metadatos
+herramientas/         notas enlazadas (código propio, con pruebas)
+plantillas/           plantilla de episodio nuevo
+```
+
+## Estado
+
+Proyecto activo desde el 2026-12-13. Episodio 001 (xarray) listo para
+audio; los siguientes nacen cuando Lucas marca un tema como PUBLICABLE.
+Publicar en YouTube o Spotify siempre requiere su palabra por pieza.
+
+## Autoría y licencia
+
+Autor: **Lucas Mateo Tabares Franco**. Las herramientas de este
+repositorio son código propio bajo licencia MIT. El contenido editorial
+(guiones y audios) es obra del autor y no lleva una licencia abierta
+declarada: se puede enlazar y citar con atribución; cualquier otro uso,
+preguntar primero.
+
 ## Crédito de origen
 
 Gracias a **zk-org** y a los contribuidores de [zk](https://github.com/zk-org/zk), proyecto bajo licencia GPL-3.0, del que se cosecharon solo ideas de notas enlazadas. No se copió código GPL; la implementación aquí es propia bajo MIT.
