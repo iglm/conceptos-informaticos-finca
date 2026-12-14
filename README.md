@@ -77,11 +77,20 @@ Publicar en YouTube o Spotify siempre requiere su palabra por pieza.
 
 ## Autoría y licencia
 
-Autor: **Lucas Mateo Tabares Franco**. Las herramientas de este
-repositorio son código propio bajo licencia MIT. El contenido editorial
-(guiones y audios) es obra del autor y no lleva una licencia abierta
-declarada: se puede enlazar y citar con atribución; cualquier otro uso,
-preguntar primero.
+Autor: **Lucas Mateo Tabares Franco**. Este repositorio usa dos
+licencias, según la capa:
+
+- **Herramientas y código** (`herramientas/`): licencia **MIT**.
+- **Guiones y textos** de los episodios: licencia **Creative Commons
+  Atribución-NoComercial-CompartirIgual 4.0 Internacional
+  (CC BY-NC-SA 4.0)**. Se pueden compartir y adaptar citando a
+  Lucas Mateo Tabares Franco, sin uso comercial y manteniendo la misma
+  licencia en las versiones derivadas:
+  https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es
+
+El detalle está en [`LICENSE.md`](LICENSE.md). El audio no queda
+incluido en la licencia de los textos: para reutilizarlo, preguntar
+primero al autor.
 
 ## Crédito de origen
 
