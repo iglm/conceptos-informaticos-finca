@@ -30,3 +30,13 @@ Cuando Lucas dice «PUBLICABLE», «esto es un publicable» o «marca esto como 
 | N.º | Título | Concepto | Estado |
 |---|---|---|---|
 | 001 | xarray: datos con etiquetas, como costales rotulados | Arreglos multidimensionales etiquetados, alineación, zonas horarias | listo para audio |
+
+## Notas enlazadas (cosecha de ideas de zk, codigo propio MIT)
+
+Cada episodio lleva frontmatter con `id` unico, `tipo` y `etiquetas`, y puede
+enlazar otros con `[[id]]`. Herramienta propia en `herramientas/notas.py`
+(solo ideas de zk, cero codigo GPL): `indice` genera `INDICE.md`,
+`revisar` detecta enlaces rotos, huerfanas e IDs duplicados, `buscar
+<etiqueta>` filtra por etiqueta y `nueva episodio "<titulo>"` crea desde
+plantilla (`plantillas/episodio.md`). Pruebas: `python3 -m unittest
+discover herramientas`.
