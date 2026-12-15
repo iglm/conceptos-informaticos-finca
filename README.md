@@ -1,5 +1,7 @@
 # Conceptos Informáticos con Ejemplos de Finca
 
+**Español** · [English](README.en.md)
+
 Proyecto editorial y técnico de **Lucas Mateo Tabares Franco**: explicar informática, programación, redes, bases de datos, sistemas, arquitectura y automatización con ejemplos concretos de finca — lotes, café y plátano, viveros, distancias de siembra, cosecha, beneficiadero, insumos, clima, inventario, rutas y veredas.
 
 La analogía de finca ayuda a entender el mecanismo real, sin sacrificar la precisión informática. Cero datos privados, cero credenciales, cero rutas sensibles.
@@ -10,7 +12,8 @@ Cada episodio vive en `episodios/NNN-tema/` con:
 
 1. `guion.md` — explicación base: concepto informático y su analogía de finca.
 2. `guion-audio.txt` — versión limpia para narración y ElevenReader, sin símbolos difíciles de leer en voz alta.
-3. `audio.mp3` — audio narrado, cuando exista.
+3. `audio.mp3` — audio narrado, cuando exista. Los audios nuevos no se
+   suben a GitHub: se enlaza el video o episodio ya publicado.
 4. `metadatos.md` — título, concepto, analogía, estado y textos listos para YouTube y Spotify.
 
 Estados: `borrador` → `listo para audio` → `publicado`.
@@ -29,7 +32,18 @@ Cuando Lucas dice «PUBLICABLE», «esto es un publicable» o «marca esto como 
 
 | N.º | Título | Concepto | Estado |
 |---|---|---|---|
-| 001 | xarray: datos con etiquetas, como costales rotulados | Arreglos multidimensionales etiquetados, alineación, zonas horarias | listo para audio |
+| 001 | xarray: datos con etiquetas, como costales rotulados | Arreglos multidimensionales etiquetados, alineación, zonas horarias | publicado |
+
+## Videos publicados en YouTube
+
+| Tema | Video |
+|---|---|
+| Agentes livianos | https://youtu.be/P5mVeLgltkQ |
+| Python, Rust y Go | https://youtu.be/t__FKL9EuqE |
+| xarray (episodio 001) | https://youtu.be/xn3Q-1t9P6E |
+
+Aquí solo se registran los enlaces de los videos ya publicados; los
+audios no se suben a GitHub.
 
 ## Notas enlazadas (cosecha de ideas de zk, codigo propio MIT)
 
@@ -71,9 +85,11 @@ plantillas/           plantilla de episodio nuevo
 
 ## Estado
 
-Proyecto activo desde el 2026-12-13. Episodio 001 (xarray) listo para
-audio; los siguientes nacen cuando Lucas marca un tema como PUBLICABLE.
-Publicar en YouTube o Spotify siempre requiere su palabra por pieza.
+Proyecto activo desde el 2026-12-13. El episodio 001 (xarray) ya está
+publicado en YouTube, igual que los videos de agentes livianos y de
+Python, Rust y Go enlazados arriba; los siguientes nacen cuando Lucas
+marca un tema como PUBLICABLE. Publicar en YouTube o Spotify siempre
+requiere su palabra por pieza.
 
 ## Autoría y licencia
 

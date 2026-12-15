@@ -3,11 +3,13 @@
 - **Título:** xarray: datos con etiquetas, como costales rotulados
 - **Concepto informático:** arreglos multidimensionales etiquetados, alineación por coordenadas, zonas horarias
 - **Analogía de finca:** cuaderno de campo, costales rotulados, lluvia y cosecha por vereda
-- **Estado:** listo para audio
+- **Estado:** publicado
 - **Autor:** Lucas Mateo Tabares Franco
 - **Fecha:** 2026-12-13
 
 ## YouTube
+
+**Enlace:** https://youtu.be/xn3Q-1t9P6E
 
 **Título:** ¿Qué es xarray? Datos con etiquetas, explicado con ejemplos de finca
 
