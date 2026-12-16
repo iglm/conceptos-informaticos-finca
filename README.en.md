@@ -130,3 +130,20 @@ Thanks to **zk-org** and the contributors to
 [zk](https://github.com/zk-org/zk), a GPL-3.0 project from which only
 linked-notes ideas were harvested. No GPL code was copied; the
 implementation here is our own, under MIT.
+
+<!-- donaciones-lucas-mateo -->
+## Support this project
+
+This project is free and open source under its license, and it will stay that way. If you find it useful and want to support the work of Lucas Mateo Tabares Franco, you may make a voluntary donation. Donating is not required to use it, does not buy features or support, and does not change the license.
+
+- **Binance Pay ID (Binance UID):** `73300140`
+
+<details>
+<summary>Cryptocurrency donation</summary>
+
+- **USDT (BEP20 / BNB Smart Chain network):** `0x21a82b85832c9bd69f09481ade36322aff25d125`
+- **BTC (Bitcoin network):** `16QGQmpUQBnkSLtwcQQk8oYvLP9Er6EJQT`
+- **TRX (Tron / TRC20 network; minimum deposit >0.99 TRX):** `TT3zts896npdPcZgv8wTtJRQV7TJzSxaxv`
+
+Use only the network shown for each asset; sending on another network may cause loss of funds.
+</details>
