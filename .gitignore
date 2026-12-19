@@ -1,0 +1,8 @@
+# Audios y video no van a GitHub (regla de la casa)
+*.mp3
+*.wav
+*.m4a
+*.mp4
+__pycache__/
+*.pyc
+.DS_Store
